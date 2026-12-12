@@ -53,20 +53,30 @@ const AboutMe = (): JSX.Element => {
           </Link>
         </div>
       </div>
-      <div className="relative mx-auto w-full max-w-[24rem] md:justify-self-end">
-        <figure className="relative aspect-[4/5] overflow-hidden rounded-[1.25rem] bg-neutral-200 shadow-2xl shadow-neutral-900/10 dark:bg-neutral-800">
+      <div className="relative mx-auto w-full max-w-[28rem] md:-mr-4 md:justify-self-end">
+        <div
+          aria-hidden="true"
+          className="bg-theme-accent-soft absolute -inset-5 rotate-[-7deg] rounded-[3rem_1.25rem_3rem_1.25rem] opacity-80"
+        />
+        <div
+          aria-hidden="true"
+          className="border-theme-accent/30 absolute -inset-2 rotate-[3deg] rounded-[2.5rem_1rem_2.5rem_1rem] border"
+        />
+        <figure className="group relative aspect-[3/2] rotate-[1.5deg] overflow-hidden rounded-[3rem_1rem_3rem_1rem] bg-neutral-200 shadow-2xl shadow-neutral-900/20 transition-transform duration-500 hover:rotate-0 dark:bg-neutral-800">
           <Image
-            src="/images/jeromevillaruel_v4.webp"
+            src="/images/jeromevillaruel_v5.webp"
             alt="Jerome Villaruel"
             fill
             placeholder="blur"
             blurDataURL={portraitBlurDataUrls.v4}
             priority
             sizes="(max-width: 768px) 85vw, 32vw"
-            className="object-cover"
+            className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
           />
-          <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent px-6 pb-5 pt-16 text-sm font-medium text-white">
-            Based in the Philippines · Open to opportunities
+          <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent px-6 pb-5 pt-20 text-sm font-medium text-white">
+            <span className="inline-flex rounded-full border border-white/30 bg-black/20 px-3 py-1 backdrop-blur-sm">
+              Based in the Philippines · Open to opportunities
+            </span>
           </figcaption>
         </figure>
       </div>
