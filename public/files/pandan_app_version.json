@@ -1,10 +1,10 @@
 {
   "android": {
-    "version": "4.2.1",
+    "version": "4.2.2",
     "mustUpdate": true
   },
   "ios": {
-    "version": "4.2.1",
+    "version": "4.2.2",
     "mustUpdate": true
   }
 }
